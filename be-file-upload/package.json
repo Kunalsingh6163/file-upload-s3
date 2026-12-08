@@ -1,0 +1,20 @@
+{
+  "name": "be-file-upload",
+  "version": "1.0.0",
+  "description": "this is a file upload application",
+  "license": "ISC",
+  "author": "kunalsingh",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.1",
+    "nodemon": "^3.1.14"
+  }
+}
